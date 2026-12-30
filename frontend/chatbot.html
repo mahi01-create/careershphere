@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Career Chatbot — CareerSphere</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<div id="page-loader"><div class="loader-inner"><div class="loader-logo">Career<span>Sphere</span></div><div class="loader-bar"><div class="loader-bar-fill"></div></div></div></div>
+<div id="navbar-placeholder"></div>
+
+<main>
+  <div class="chat-page-bg">
+    <div class="container">
+      <div class="chat-page-head">
+        <h1>AI Career <span>Chatbot</span></h1>
+        <p>Ask one question, compare careers side-by-side, or combine multiple topics in a single message</p>
+      </div>
+
+      <!-- Smart Suggestions -->
+      <div class="chat-suggest-bar">
+        <button onclick="sendSuggestion('Tell me about AI, JEE, and CLAT')" class="suggest-chip">
+          <i class="fas fa-layer-group"></i> AI, JEE &amp; CLAT (Multi-answer)
+        </button>
+        <button onclick="sendSuggestion('Compare Science vs Commerce')" class="suggest-chip">
+          <i class="fas fa-balance-scale"></i> Science vs Commerce
+        </button>
+        <button onclick="sendSuggestion('Which stream should I choose after 10th?')" class="suggest-chip">
+          <i class="fas fa-compass"></i> Stream after 10th
+        </button>
+        <button onclick="sendSuggestion('Compare AI vs Software Engineering')" class="suggest-chip">
+          <i class="fas fa-robot"></i> AI vs Software Eng.
+        </button>
+        <button onclick="sendSuggestion('Tell me about NEET, CA, and Design')" class="suggest-chip">
+          <i class="fas fa-sparkles"></i> NEET, CA &amp; Design
+        </button>
+        <button onclick="sendSuggestion('Scholarships and study abroad tips')" class="suggest-chip">
+          <i class="fas fa-globe"></i> Scholarships &amp; Abroad
+        </button>
+      </div>
+
+      <!-- Chat Widget -->
+      <div class="chat-wrap">
+        <div class="chat-header">
+          <div class="chat-avatar"><i class="fas fa-robot"></i></div>
+          <div>
+            <div class="chat-name">CareerSphere AI Assistant</div>
+            <div class="chat-status">Online — Multi-answer mode active</div>
+          </div>
+          <span class="chat-topic-pill" id="chat-topic-pill" style="display:none"></span>
+          <button onclick="clearChat()" class="btn btn-outline btn-sm" style="margin-left:auto;font-size:.78rem">
+            <i class="fas fa-rotate-left"></i> Reset
+          </button>
+        </div>
+
+        <div class="chat-messages" id="chat-messages">
+          <!-- Messages injected by JS -->
+        </div>
+
+        <div class="chat-input-wrap">
+          <div class="chat-input-area">
+            <textarea id="chat-input" placeholder="Try: &quot;Compare CA vs MBA&quot; or &quot;Tell me about AI, NEET, and Law&quot;..." rows="1"></textarea>
+            <button class="chat-send" id="chat-send" title="Send message" aria-label="Send message">
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </div>
+          <div class="chat-hints">
+            <span><kbd>Enter</kbd> to send &middot; <kbd>Shift</kbd>+<kbd>Enter</kbd> for new line</span>
+            <span>Supports multi-topic &amp; follow-up questions</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<div id="footer-placeholder"></div>
+<script src="/js/script.js"></script>
+</body>
+</html>
